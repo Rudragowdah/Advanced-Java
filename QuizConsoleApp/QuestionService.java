@@ -34,4 +34,18 @@ public class QuestionService {
 
     }
 
+    public void printScore() {
+        int score = 0;
+
+        for (int i = 0; i < questions.length; i++) {
+            Question question = questions[i];
+            String actualAnswer = question.getAnswer();
+            String userAnswer = selection[i];
+            if (actualAnswer.equals(userAnswer)) {
+                score++;
+            }
+        }
+        System.out.println("Your Score is : " + score);
+    }
+
 }
